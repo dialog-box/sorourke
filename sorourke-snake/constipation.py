@@ -1,0 +1,14 @@
+TILE_BIGNESS = 48
+NOR = 10
+NOC = 10
+
+LL = 4
+FPS = 1
+
+SW = (NOC + 2) * TILE_BIGNESS
+SH = (NOR + 2) * TILE_BIGNESS
+
+UP = (0,-1)
+DOWN = (0,+1)
+LEFT = (-1,0)
+RIGHT = (+1,0)
